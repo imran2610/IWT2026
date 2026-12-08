@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Pseudo-element ::before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class :first-child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class :nth-child */
+        li:nth-child(2) {
+            color: green;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+        }
+
+        /* Pseudo-element ::after */
+        .box p::after {
+            content: " ✔";
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to CSS Effects</h1>
+
+    <div class="box">
+
+        <h2>Our Features</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <p>Learn Web Development</p>
+
+        <button>Click Here</button>
+
+        <br><br>
+
+        <input type="text"
+        placeholder="Enter your name">
+
+    </div>
+
+</body>
+</html>

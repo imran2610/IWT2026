@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            animation: fade 2s infinite alternate;
+        }
+
+        /* Keyframe Animation */
+        @keyframes fade {
+            from {
+                opacity: 0.5;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Card Styling */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        /* Image Animation */
+        img {
+            width: 150px;
+            height: 120px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+        /* Button Transition */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.5s,
+                        transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: translateY(-5px);
+        }
+
+        /* Moving Animation */
+        .moving {
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-20px);
+            }
+            to {
+                transform: translateX(20px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform and Animation</h1>
+
+    <p class="moving">
+        Welcome to CSS Animation Website
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/200/150?random=1"
+            alt="Nature Image">
+
+            <h2>Nature</h2>
+
+            <p>Beautiful nature images.</p>
+
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/200/150?random=2"
+            alt="Technology Image">
+
+            <h2>Technology</h2>
+
+            <p>Explore modern technology.</p>
+
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/200/150?random=3"
+            alt="Education Image">
+
+            <h2>Education</h2>
+
+            <p>Learn new things every day.</p>
+
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

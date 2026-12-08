@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card Layout</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 250px;
+            height: 300px;
+            background-color: white;
+            border: 2px solid black;
+            padding: 20px;
+            margin: 15px;
+            box-sizing: border-box;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            color: blue;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: green;
+        }
+
+        .card button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products and Services</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Laptop</h2>
+            <p>High performance laptop.</p>
+            <p>Price: Rs. 50000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Smartphone</h2>
+            <p>Latest smartphone with new features.</p>
+            <p>Price: Rs. 20000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>Professional website design service.</p>
+            <p>Price: Rs. 5000</p>
+            <button>View Service</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
